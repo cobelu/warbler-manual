@@ -1,8 +1,13 @@
 \documentclass{article}
+
 \usepackage[utf8]{inputenc}
 \usepackage{geometry}
+\usepackage{hyperref}
 \usepackage{xcolor}
-\usepackage{subfiles}  % Best loaded last in the preamble
+\usepackage{xparse}
+
+% Best loaded last in the preamble
+\usepackage{subfiles}
 
 \geometry{
   left=20pt,
@@ -19,12 +24,46 @@
 
 \newcommand\todo[1]{\textcolor{red}{#1}}
 
+
+\newcounter{stepctr}
+
+\newcommand{\checkbox}{%
+    \stepcounter{stepctr}%
+    \raisebox{-0.1ex}{%
+        \CheckBox[
+            name=step\thestepctr,
+            width=1.5ex,
+            height=1.5ex,
+            borderwidth=0.4,
+            bordercolor={0 0 0}
+        ]{}%
+    }%
+}
+
+% \Step{name}[parts]{description}
+%
+% name        = required
+% parts       = optional
+% description = required
+
+
+\NewDocumentCommand{\Step}{m o m}{%
+    \par\medskip
+    \noindent
+    \checkbox\quad
+    \textbf{#1}%
+    \IfValueT{#2}{\ (#2)}%
+    : #3
+    \par\medskip
+}
+
 \maketitle
 
 \tableofcontents
 
-\subfile{01_General-Methodology}
-\subfile{02_Construction-Methodology}
+\subfile{01_General-Methodology.tex}
+
+\subfile{07_Rear-Fuselage.tex}
 
 
 \end{document}
