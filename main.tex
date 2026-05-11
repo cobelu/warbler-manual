@@ -2,6 +2,7 @@
 \usepackage[utf8]{inputenc}
 \usepackage{geometry}
 \usepackage{xcolor}
+\usepackage{subfiles}  % Best loaded last in the preamble
 
 \geometry{
   left=20pt,
@@ -16,21 +17,14 @@
 
 \begin{document}
 
-\newcommand{\Warbler}[0]{\texttt{Warbler}}
-
 \newcommand\todo[1]{\textcolor{red}{#1}}
-
-\newenvironment{checklist}{
-    \begin{list}{\chk}
-            {\setlength{\parsep}{0pt plus2pt minus1pt} 
-            \setlength{\labelsep}{1pt} }
-            }
-    {\end{list}}
 
 \maketitle
 
 \tableofcontents
 
-\include{01_General-Methodology}
+\subfile{01_General-Methodology}
+\subfile{02_Construction-Methodology}
+
 
 \end{document}
