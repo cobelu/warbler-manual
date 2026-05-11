@@ -1,0 +1,36 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage{geometry}
+\usepackage{xcolor}
+
+\geometry{
+  left=20pt,
+  right=20pt,
+  top=20pt,
+  bottom=20pt,
+}
+
+\title{Warbler Construction Manual}
+\author{Connor Luckett}
+\date{Pre-Release}
+
+\begin{document}
+
+\newcommand{\Warbler}[0]{\texttt{Warbler}}
+
+\newcommand\todo[1]{\textcolor{red}{#1}}
+
+\newenvironment{checklist}{
+    \begin{list}{\chk}
+            {\setlength{\parsep}{0pt plus2pt minus1pt} 
+            \setlength{\labelsep}{1pt} }
+            }
+    {\end{list}}
+
+\maketitle
+
+\tableofcontents
+
+\include{01_General-Methodology}
+
+\end{document}
