@@ -7,7 +7,7 @@
 The Warbler uses a modular design.
 This allows reusable tooling.
 
-Reusable Channel Forms
+\subsection{Reusable Channel Forms}
 
 The Warbler's fuselage uses a common size of channel.
 Bending brakes are expensive and take up a large amount of shop space.
@@ -29,13 +29,15 @@ Imperfections can be adjusted by hand with a hand seamer.
 
 % TODO: Diagram goes here
 
-Pulled Rivets
+\subsection{Pulled Rivets}
 
 % TODO: Which model did Chris Heintz start with?
 Though some have reservations about pulled rivets,
 they have become the standard new designs since the early adoption by Chris Heintz on the Zenith 2XX.
+Modern Cherry commercial pulled rivets reliably retain their stems and offer very competitve shear strengths,
+which is discussed in the next section.
 
-Substitutions of Rivets
+\subsection{Substitutions of Rivets}
 
 Van's Aircraft typically uses a pulled rivet known as the LPS4-3.
 It is a resold GSMD41-43APG Gesipa PolyGrip Rivet.
@@ -46,21 +48,24 @@ Zenith uses Avex rivets.
 An A4 rivet has a minimum shear strength of 110 lbf.
 % https://www.aircraftspruce.com/catalog/hapages/zenithac-blindrivets.php
 
-The aluminum BSPS-42 rivet used by Thatcher aircraft has a 200 lb. shear strength
+The aluminum BSPS-42 rivet used by Thatcher aircraft has a 200 lb. shear strength at a cost of \$0.07 each.
 
-The stainless CCP-42 rivet used by Sonex has a 450 lb. shear strength.
+The stainless CCP-42 rivet used by Sonex has a 450 lb. shear strength at a cost of \$0.19 each.
+
+That's why we only suggest using the BSPS-42 rivet, which offers the best "strength-value" of 28.6 lb/\textcentoldstyle.
 
 TODO: Batch Testing
 
 \begin{table}
 \centering
-\begin{tabular}{|l|c|}
+\begin{tabular}{|l|c|c|c|}
 \hline
-\textbf{Rivet Type} & \textbf{Shear Strength (lb)} \\
+\textbf{Rivet Type} & \textbf{Shear Strength (lb)} & \textbf{Price \textcentoldstyle} & \textbf{Strength per Cent (lb / \textcentoldstyle)} \\
 \hline
-Avex A4   & 130 \\
-BSPS-42   & 200 \\
-CCP-42    & 450 \\
+Avex A4   & 130 & & \\ 
+GSMD41-43APG & 162 & & \\
+BSPS-42   & 200 & & \\
+CCP-42    & 450 & & \\
 \hline
 \end{tabular}
 \caption{Blind rivet shear strength comparison}
@@ -74,12 +79,19 @@ While some designers (e.g., Zenith, Sling) utilize metric dimensions,
 the Warbler continues to make use of US customary units.
 This is done because the raw materials from which it's made use US Customary units.
 
-\subsection{6061 Aluminum}
+\subsection{Aluminum}
+
+\subsubsection{6061-T6}
 
 There exist several series of aluminum.
 6061-T6 balances a reasonable level of strength with exceptional corrosion properties.
 It is used as the primary material.
 
+\subsubsection{2024-T3/T4}
 There is no need to use 2024-T3/T4.
+Though about 30\% stronger and commonly used in aviation,
+the extra cost and corrosion resistance properties
+when compared to 6061 are enough for us to discourage its use.
+% TODO: https://www.makeitfrom.com/compare/2024-AlCu4Mg1-3.1355-2L97-A92024-Aluminum/6061-AlMg1SiCu-3.3214-H20-A96061-Aluminum
 
 \end{document}
