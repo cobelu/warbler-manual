@@ -1,20 +1,26 @@
 \documentclass{article}
 
+\usepackage{caption}
 \usepackage[utf8]{inputenc}
 \usepackage{geometry}
 \usepackage{hyperref}
 \usepackage{hyperref}
+\usepackage{multicol}
 \usepackage{tcolorbox}
 \usepackage{xcolor}
 \usepackage{xparse}
 % Best loaded last in the preamble
 \usepackage{subfiles}
 
+\graphicspath{ {./images/} }
+
 \geometry{
-  left=20pt,
-  right=20pt,
-  top=20pt,
-  bottom=20pt,
+    paper=legalpaper,
+    landscape,
+    left=20pt,
+    right=20pt,
+    top=20pt,
+    bottom=20pt
 }
 
 % Color Boxes (tips, warnings, etc.)
@@ -71,6 +77,8 @@
 
 \maketitle
 
+\begin{multicols}{2}
+
 \tableofcontents
 
 \subfile{01_General-Methodology.tex}
@@ -78,5 +86,7 @@
 \subfile{03_Design-Methodology.tex}
 \subfile{04_Materials.tex}
 \subfile{07_Rear-Fuselage.tex}
+
+\end{multicols}
 
 \end{document}
