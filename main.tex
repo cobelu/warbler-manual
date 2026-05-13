@@ -3,11 +3,14 @@
 \usepackage[utf8]{inputenc}
 \usepackage{geometry}
 \usepackage{hyperref}
+\usepackage{hyperref}
+\usepackage{tcolorbox}
 \usepackage{xcolor}
 \usepackage{xparse}
-
 % Best loaded last in the preamble
 \usepackage{subfiles}
+
+\hypersetup{pdfborder={0 0 1}}
 
 \geometry{
   left=20pt,
@@ -16,17 +19,24 @@
   bottom=20pt,
 }
 
-\title{Warbler Construction Manual}
-\author{Connor Luckett}
-\date{Pre-Release}
+    % Color Boxes (tips, warnings, etc.)
 
-\begin{document}
+    \newtcolorbox{tipbox}{
+    colback=red!5!white,
+    colframe=red!75!black,
+    title=Warning,
+    fonttitle=\bfseries
+}
 
-\newcommand\todo[1]{\textcolor{red}{#1}}
+\newtcolorbox{warningbox}{
+    colback=red!5!white,
+    colframe=red!75!black,
+    title=Warning,
+    fonttitle=\bfseries
+}
 
 
 \newcounter{stepctr}
-
 \newcommand{\checkbox}{%
     \stepcounter{stepctr}%
     \raisebox{-0.1ex}{%
@@ -35,7 +45,7 @@
             width=1.5ex,
             height=1.5ex,
             borderwidth=0.4,
-            bordercolor={0 0 0}
+            bordercolor=0 0 0
         ]{}%
     }%
 }
@@ -45,8 +55,6 @@
 % name        = required
 % parts       = optional
 % description = required
-
-
 \NewDocumentCommand{\Step}{m o m}{%
     \par\medskip
     \noindent
@@ -57,6 +65,12 @@
     \par\medskip
 }
 
+\title{Warbler Construction Manual}
+\author{Connor Luckett}
+\date{Pre-Release}
+
+\begin{document}
+
 \maketitle
 
 \tableofcontents
@@ -64,6 +78,5 @@
 \subfile{01_General-Methodology.tex}
 
 \subfile{07_Rear-Fuselage.tex}
-
 
 \end{document}
