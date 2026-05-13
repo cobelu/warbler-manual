@@ -19,10 +19,10 @@
 \geometry{
     paper=legalpaper,
     landscape,
-    left=20pt,
-    right=20pt,
-    top=20pt,
-    bottom=20pt
+    left=50pt,
+    right=50pt,
+    top=50pt,
+    bottom=50pt
 }
 
 % Color Boxes (tips, warnings, etc.)
@@ -55,6 +55,17 @@
     ]{}
 }
 
+\NewDocumentCommand{\QA}{m o m}{%
+    \par\medskip
+    \noindent
+    \textbf{Q: #1}%
+    \IfValueT{#2}{\ (\textit{#2})}%
+    \par
+    \noindent
+    \textbf{A:} #3
+    \par\medskip
+}
+
 % \Step{name}[parts]{description}
 %
 % name        = required
@@ -65,7 +76,7 @@
     \noindent
 
     % ID + checkbox + title
-    \textbf{\thestepctr}\quad
+    \textbf{Step \thestepctr}\quad
     \checkbox\quad
     \textbf{#1}%
     \IfValueT{#2}{\ (#2)}%
@@ -86,6 +97,8 @@
 
 \setlength{\parskip}{6pt}
 \setlength{\parindent}{0pt}
+\setlength{\columnsep}{15pt}
+\setlength{\columnseprule}{0.4pt}
 
 \title{Warbler Construction Manual}
 \author{Connor Luckett}
@@ -98,6 +111,8 @@
 \begin{multicols}{2}
 
 \tableofcontents
+
+\newpage
 
 \subfile{01_General-Methodology.tex}
 \subfile{02_Construction-Methodology.tex}
