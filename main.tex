@@ -7,6 +7,8 @@
 \usepackage{hyperref}
 \usepackage{multicol}
 \usepackage{tcolorbox}
+\usepackage{tikz}
+\usepackage{tikz-dependency}
 \usepackage{xcolor}
 \usepackage{xparse}
 % Best loaded last in the preamble
@@ -40,18 +42,17 @@
 }
 
 
-\newcounter{stepctr}
-\newcommand{\checkbox}{%
-    \stepcounter{stepctr}%
-    \raisebox{-0.1ex}{%
-        \CheckBox[
-            name=step\thestepctr,
-            width=1.5ex,
-            height=1.5ex,
-            borderwidth=0.4,
-            bordercolor=0 0 0
-        ]{}%
-    }%
+\newcounter{stepctr}[section] % resets every section
+\renewcommand{\thestepctr}{\thesection.\arabic{stepctr}}
+\newcommand{\checkbox}{
+    \stepcounter{stepctr}
+    \CheckBox[
+        name=step\thestepctr,
+        width=1.6ex,
+        height=1.6ex,
+        borderwidth=0.4,
+        bordercolor={0 0 0}
+    ]{}
 }
 
 % \Step{name}[parts]{description}
@@ -62,10 +63,24 @@
 \NewDocumentCommand{\Step}{m o m}{%
     \par\medskip
     \noindent
+
+    % ID + checkbox + title
+    \textbf{\thestepctr}\quad
     \checkbox\quad
     \textbf{#1}%
     \IfValueT{#2}{\ (#2)}%
-    : #3
+    \par
+
+    % description
+    #3
+
+    \par\smallskip
+
+    % time tracking line
+    \noindent
+    \textit{Time: }\underline{\hspace{4cm}} min.
+    \textit{Initails: }\underline{\hspace{4cm}}
+
     \par\medskip
 }
 
@@ -88,6 +103,7 @@
 \subfile{02_Construction-Methodology.tex}
 \subfile{03_Design-Methodology.tex}
 \subfile{04_Materials.tex}
+\subfile{04_Progress-Tree.tex}
 \subfile{07_Rear-Fuselage.tex}
 
 \end{multicols}

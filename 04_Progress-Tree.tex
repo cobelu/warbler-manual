@@ -1,6 +1,48 @@
+\documentclass[main.tex]{subfiles}
+
+\begin{document}
+
 \section{Progress Tree}
 
 We have to shamelessly admit: we stole this idea from Sonex.
 Yet, we hope to provide a much more detailed (and correct) tree structure.
 
-% TODO: Tree
+
+\begin{tikzpicture}[
+    level distance=12mm,
+    level 1/.style={sibling distance=40mm},
+    level 2/.style={sibling distance=20mm},
+    every node/.style={draw, rectangle, inner sep=2pt, font=\small},
+    edge from parent/.style={draw}
+]
+
+\node {S}
+child {
+    node {NP}
+    child { node {D} child { node {The} } }
+    child { node {N} child { node {cat} } }
+}
+child {
+    node {VP}
+    child {
+        node {V}
+        child { node {sat} }
+    }
+    child {
+        node {PP}
+        child {
+            node {P}
+            child { node {on} }
+        }
+        child {
+            node {NP}
+            child { node {D} child { node {the} } }
+            child { node {N} child { node {mat} } }
+        }
+    }
+};
+
+\end{tikzpicture}
+
+
+\end{document}
