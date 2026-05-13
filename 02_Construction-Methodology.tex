@@ -1,3 +1,9 @@
+\documentclass[main.tex]{subfiles}
+
+\begin{document}
+
+\section{Construction Methodology}
+
 The Warbler uses a modular design.
 This allows reusable tooling.
 
@@ -46,8 +52,29 @@ The stainless CCP-42 rivet used by Sonex has a 450 lb. shear strength.
 
 TODO: Batch Testing
 
+\begin{table}[h]
+\centering
+\begin{tabular}{|l|c|}
+\hline
+\textbf{Rivet Type} & \textbf{Shear Strength (lb)} \\
+\hline
+Avex A4   & 130 \\
+BSPS-42   & 200 \\
+CCP-42    & 450 \\
+\hline
+\end{tabular}
+\caption{Blind rivet shear strength comparison}
+\label{tab:rivet_strengths}
+\end{table}
 
-6061 Aluminum
+\subsection{US Customary Units}
+
+We apologize to those outside of the United States.
+While some designers (e.g., Zenith, Sling) utilize metric dimensions,
+the Warbler continues to make use of US customary units.
+This is done because the raw materials from which it's made use US Customary units.
+
+\subsection{6061 Aluminum}
 
 There exist several series of aluminum.
 6061-T6 balances a reasonable level of strength with exceptional corrosion properties.

@@ -10,8 +10,6 @@
 % Best loaded last in the preamble
 \usepackage{subfiles}
 
-\hypersetup{pdfborder={0 0 1}}
-
 \geometry{
   left=20pt,
   right=20pt,
@@ -19,9 +17,9 @@
   bottom=20pt,
 }
 
-    % Color Boxes (tips, warnings, etc.)
+% Color Boxes (tips, warnings, etc.)
 
-    \newtcolorbox{tipbox}{
+\newtcolorbox{tipbox}{
     colback=red!5!white,
     colframe=red!75!black,
     title=Warning,
@@ -76,7 +74,9 @@
 \tableofcontents
 
 \subfile{01_General-Methodology.tex}
-
+\subfile{02_Construction-Methodology.tex}
+\subfile{03_Design-Methodology.tex}
+\subfile{04_Materials.tex}
 \subfile{07_Rear-Fuselage.tex}
 
 \end{document}
